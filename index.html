@@ -2,11 +2,11 @@
 <html lang="th">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Happy New Year | GOOD CRUMB</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Mali:wght@400;500;600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Mali:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg-top: #e8f4fc;
@@ -44,7 +44,6 @@
       padding: 20px 16px;
     }
 
-    /* Twinkling Stars */
     .stars {
       position: fixed;
       inset: 0;
@@ -59,11 +58,10 @@
       background: #ffd966;
       clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
       animation: twinkle var(--dur, 2.5s) ease-in-out infinite;
-      opacity: 0.7;
     }
 
     @keyframes twinkle {
-      0%, 100% { transform: scale(0.7); opacity: 0.35; }
+      0%, 100% { transform: scale(0.75); opacity: 0.35; }
       50% { transform: scale(1.25); opacity: 1; }
     }
 
@@ -75,35 +73,22 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
-      min-height: 540px;
+      gap: 14px;
     }
 
-    /* Card inside the gift */
     .card {
       width: 100%;
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.96);
       border-radius: 28px;
-      padding: 32px 24px 26px;
+      padding: 28px 22px 24px;
       text-align: center;
       box-shadow: 0 18px 40px rgba(79, 146, 200, 0.16);
       border: 2px solid #dcedfa;
-      transform: translateY(36px) scale(0.86);
-      opacity: 0;
-      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.8s ease;
-      position: relative;
-      z-index: 2;
-    }
-
-    .opened .card {
-      transform: translateY(0) scale(1);
-      opacity: 1;
     }
 
     .brand {
       font-family: 'Fredoka', sans-serif;
-      font-size: 1.6rem;
+      font-size: 1.65rem;
       font-weight: 600;
       letter-spacing: 0.08em;
       color: var(--blue-dark);
@@ -111,31 +96,28 @@
     }
 
     .tagline {
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       font-weight: 600;
       color: var(--text-soft);
-      letter-spacing: 0.03em;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
-    /* Cookie & Cracker Illustration */
     .treats {
       display: flex;
       justify-content: center;
       align-items: center;
       gap: 18px;
-      margin: 10px 0 18px;
+      margin: 8px 0 16px;
     }
 
     .cookie {
-      width: 58px;
-      height: 58px;
+      width: 56px;
+      height: 56px;
       border-radius: 50%;
       background: radial-gradient(circle at 30% 30%, #e7b27d, var(--cookie));
       border: 2px solid var(--cookie-dark);
       position: relative;
       box-shadow: 0 6px 12px rgba(176, 115, 64, 0.25);
-      animation: float 3s ease-in-out infinite;
     }
 
     .chip {
@@ -145,11 +127,11 @@
       background: var(--choco);
       border-radius: 45% 55% 50% 50%;
     }
-    .chip:nth-child(1) { top: 12px; left: 16px; }
+    .chip:nth-child(1) { top: 12px; left: 15px; }
     .chip:nth-child(2) { top: 18px; right: 12px; width: 7px; height: 7px; }
     .chip:nth-child(3) { bottom: 14px; left: 14px; width: 9px; height: 7px; }
-    .chip:nth-child(4) { bottom: 16px; right: 16px; }
-    .chip:nth-child(5) { top: 27px; left: 26px; width: 6px; height: 6px; }
+    .chip:nth-child(4) { bottom: 15px; right: 15px; }
+    .chip:nth-child(5) { top: 26px; left: 25px; width: 6px; height: 6px; }
 
     .cracker {
       width: 52px;
@@ -163,7 +145,6 @@
       padding: 8px;
       box-shadow: 0 6px 12px rgba(201, 152, 80, 0.25);
       transform: rotate(8deg);
-      animation: float 3s ease-in-out infinite 0.4s;
     }
 
     .dot {
@@ -171,11 +152,6 @@
       height: 4px;
       border-radius: 50%;
       background: #b07d3a;
-    }
-
-    @keyframes float {
-      0%, 100% { transform: translateY(0) rotate(0deg); }
-      50% { transform: translateY(-5px) rotate(3deg); }
     }
 
     .title-en {
@@ -189,7 +165,7 @@
       font-size: 0.94rem;
       line-height: 1.55;
       color: var(--text-main);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       font-weight: 500;
     }
 
@@ -198,17 +174,16 @@
       font-size: 0.92rem;
       line-height: 1.7;
       color: var(--text-soft);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .signature {
       font-size: 0.85rem;
       font-weight: 700;
       color: var(--blue-dark);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
-    /* Contact Section */
     .contact-box {
       border-top: 1.5px dashed #d3e6f6;
       padding-top: 14px;
@@ -233,16 +208,11 @@
       background: #f2fbf5;
       color: #058c3c;
       border: 1px solid #bcebd0;
-      padding: 7px 14px;
+      padding: 8px 16px;
       border-radius: 999px;
       text-decoration: none;
-      font-size: 0.82rem;
+      font-size: 0.84rem;
       font-weight: 700;
-      transition: transform 0.15s ease, background 0.15s ease;
-    }
-
-    .line-btn:active {
-      transform: scale(0.96);
     }
 
     .line-dot {
@@ -250,123 +220,73 @@
       height: 8px;
       border-radius: 50%;
       background: var(--line-green);
-      display: inline-block;
     }
 
-    /* Gift Box */
-    .gift-wrapper {
-      position: relative;
-      width: 170px;
-      height: 150px;
-      margin-top: -10px;
-      display: flex;
-      justify-content: center;
-      align-items: flex-end;
-      transition: transform 0.8s ease, opacity 0.8s ease, margin-top 0.8s ease;
+    .gift-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #ffffff;
+      border: 1.5px solid #cde4f7;
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--blue-dark);
       cursor: pointer;
+      box-shadow: 0 8px 18px rgba(79, 146, 200, 0.14);
     }
 
-    .opened .gift-wrapper {
-      transform: scale(0.62) translateY(10px);
-      opacity: 0.9;
-      margin-top: -18px;
-    }
-
-    .box-body {
-      width: 140px;
-      height: 98px;
+    .mini-box {
+      width: 22px;
+      height: 18px;
       background: linear-gradient(135deg, var(--blue-main), var(--blue-dark));
-      border-radius: 0 0 14px 14px;
+      border-radius: 4px;
       position: relative;
-      box-shadow: 0 12px 24px rgba(79, 146, 200, 0.3);
     }
 
-    .box-body::before {
+    .mini-box::before {
       content: "";
       position: absolute;
       left: 50%;
       transform: translateX(-50%);
-      width: 24px;
+      width: 4px;
       height: 100%;
       background: var(--ribbon);
     }
 
-    .box-lid {
-      position: absolute;
-      bottom: 92px;
-      width: 156px;
-      height: 30px;
-      background: linear-gradient(135deg, var(--blue-light), var(--blue-main));
-      border-radius: 8px;
-      box-shadow: 0 6px 12px rgba(79, 146, 200, 0.25);
-      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.7s ease;
-      transform-origin: left bottom;
-    }
-
-    .box-lid::before {
+    .mini-box::after {
       content: "";
       position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 24px;
-      height: 100%;
-      background: var(--ribbon);
+      top: -3px;
+      left: -2px;
+      right: -2px;
+      height: 5px;
+      background: var(--blue-light);
+      border-radius: 3px;
+      transition: transform 0.35s ease, opacity 0.35s ease;
     }
 
-    .bow {
-      position: absolute;
-      top: -18px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 56px;
-      height: 22px;
+    .stage.closed .mini-box::after {
+      transform: translateY(0);
+      opacity: 1;
     }
 
-    .bow::before,
-    .bow::after {
-      content: "";
-      position: absolute;
-      width: 26px;
-      height: 20px;
-      border: 5px solid var(--ribbon-dark);
-      border-radius: 50% 50% 0 50%;
-      background: var(--ribbon);
+    .stage.opened .mini-box::after {
+      transform: translate(-5px, -5px) rotate(-25deg);
+      opacity: 0.7;
     }
 
-    .bow::before {
-      left: 0;
-      transform: rotate(-18deg);
-    }
-
-    .bow::after {
-      right: 0;
-      border-radius: 50% 50% 50% 0;
-      transform: rotate(18deg);
-    }
-
-    .opened .box-lid {
-      transform: translate(-36px, -68px) rotate(-28deg);
-      opacity: 0;
-    }
-
-    .hint {
-      margin-top: 12px;
-      font-size: 0.78rem;
-      color: var(--text-soft);
-      opacity: 0.85;
-      transition: opacity 0.4s ease;
-    }
-
-    .opened .hint {
-      opacity: 0;
-      pointer-events: none;
+    .stage.closed .card {
+      display: none;
     }
   </style>
 </head>
 <body>
   <div class="stars" id="stars"></div>
 
-  <main class="stage" id="stage">
+  <main class="stage opened" id="stage">
     <section class="card" aria-label="New Year Greeting Card">
       <div class="brand">GOOD CRUMB</div>
       <div class="tagline">Little treats, lovely moments.</div>
@@ -405,17 +325,13 @@
       </div>
     </section>
 
-    <div class="gift-wrapper" id="gift" role="button" aria-label="Open gift box">
-      <div class="box-lid">
-        <div class="bow"></div>
-      </div>
-      <div class="box-body"></div>
-    </div>
-    <div class="hint">กำลังเปิดกล่องของขวัญ...</div>
+    <button class="gift-toggle" id="toggleBtn" type="button">
+      <span class="mini-box" aria-hidden="true"></span>
+      <span id="toggleLabel">พับเก็บการ์ด / ดูกล่องของขวัญ</span>
+    </button>
   </main>
 
   <script>
-    // Create twinkling stars
     const starsEl = document.getElementById('stars');
     for (let i = 0; i < 24; i++) {
       const s = document.createElement('div');
@@ -427,16 +343,16 @@
       starsEl.appendChild(s);
     }
 
-    // Auto-open gift box
     const stage = document.getElementById('stage');
-    const gift = document.getElementById('gift');
+    const toggleBtn = document.getElementById('toggleBtn');
+    const toggleLabel = document.getElementById('toggleLabel');
 
-    setTimeout(() => {
-      stage.classList.add('opened');
-    }, 800);
-
-    gift.addEventListener('click', () => {
-      stage.classList.toggle('opened');
+    toggleBtn.addEventListener('click', () => {
+      const isOpened = stage.classList.toggle('opened');
+      stage.classList.toggle('closed', !isOpened);
+      toggleLabel.textContent = isOpened
+        ? 'พับเก็บการ์ด / ดูกล่องของขวัญ'
+        : 'เปิดกล่องของขวัญดูการ์ด';
     });
   </script>
 </body>
