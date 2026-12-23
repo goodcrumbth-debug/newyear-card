@@ -186,3 +186,258 @@
     }
 
     .msg-en {
+      font-size: 0.94rem;
+      line-height: 1.55;
+      color: var(--text-main);
+      margin-bottom: 14px;
+      font-weight: 500;
+    }
+
+    .msg-th {
+      font-family: 'Mali', sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: var(--text-soft);
+      margin-bottom: 18px;
+    }
+
+    .signature {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--blue-dark);
+      margin-bottom: 18px;
+    }
+
+    /* Contact Section */
+    .contact-box {
+      border-top: 1.5px dashed #d3e6f6;
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .contact-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-soft);
+      font-weight: 600;
+    }
+
+    .line-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #f2fbf5;
+      color: #058c3c;
+      border: 1px solid #bcebd0;
+      padding: 7px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .line-btn:active {
+      transform: scale(0.96);
+    }
+
+    .line-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--line-green);
+      display: inline-block;
+    }
+
+    /* Gift Box */
+    .gift-wrapper {
+      position: relative;
+      width: 170px;
+      height: 150px;
+      margin-top: -10px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      transition: transform 0.8s ease, opacity 0.8s ease, margin-top 0.8s ease;
+      cursor: pointer;
+    }
+
+    .opened .gift-wrapper {
+      transform: scale(0.62) translateY(10px);
+      opacity: 0.9;
+      margin-top: -18px;
+    }
+
+    .box-body {
+      width: 140px;
+      height: 98px;
+      background: linear-gradient(135deg, var(--blue-main), var(--blue-dark));
+      border-radius: 0 0 14px 14px;
+      position: relative;
+      box-shadow: 0 12px 24px rgba(79, 146, 200, 0.3);
+    }
+
+    .box-body::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 24px;
+      height: 100%;
+      background: var(--ribbon);
+    }
+
+    .box-lid {
+      position: absolute;
+      bottom: 92px;
+      width: 156px;
+      height: 30px;
+      background: linear-gradient(135deg, var(--blue-light), var(--blue-main));
+      border-radius: 8px;
+      box-shadow: 0 6px 12px rgba(79, 146, 200, 0.25);
+      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.7s ease;
+      transform-origin: left bottom;
+    }
+
+    .box-lid::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 24px;
+      height: 100%;
+      background: var(--ribbon);
+    }
+
+    .bow {
+      position: absolute;
+      top: -18px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 56px;
+      height: 22px;
+    }
+
+    .bow::before,
+    .bow::after {
+      content: "";
+      position: absolute;
+      width: 26px;
+      height: 20px;
+      border: 5px solid var(--ribbon-dark);
+      border-radius: 50% 50% 0 50%;
+      background: var(--ribbon);
+    }
+
+    .bow::before {
+      left: 0;
+      transform: rotate(-18deg);
+    }
+
+    .bow::after {
+      right: 0;
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(18deg);
+    }
+
+    .opened .box-lid {
+      transform: translate(-36px, -68px) rotate(-28deg);
+      opacity: 0;
+    }
+
+    .hint {
+      margin-top: 12px;
+      font-size: 0.78rem;
+      color: var(--text-soft);
+      opacity: 0.85;
+      transition: opacity 0.4s ease;
+    }
+
+    .opened .hint {
+      opacity: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+
+  <main class="stage" id="stage">
+    <section class="card" aria-label="New Year Greeting Card">
+      <div class="brand">GOOD CRUMB</div>
+      <div class="tagline">Little treats, lovely moments.</div>
+
+      <div class="treats" aria-hidden="true">
+        <div class="cookie">
+          <span class="chip"></span>
+          <span class="chip"></span>
+          <span class="chip"></span>
+          <span class="chip"></span>
+          <span class="chip"></span>
+        </div>
+        <div class="cracker">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        </div>
+      </div>
+
+      <h1 class="title-en">Happy New Year 2027</h1>
+      <p class="msg-en">
+        Wishing you a warm, bright, and joyful year filled with little treats and lovely moments.
+      </p>
+      <p class="msg-th">
+        ขอให้ปีใหม่นี้เป็นปีที่อบอุ่น สดใส และเต็มไปด้วยรอยยิ้มในทุกๆ วัน<br />
+        ขอบคุณที่ให้ GOOD CRUMB เป็นส่วนหนึ่งของช่วงเวลาดีๆ ของคุณครับ
+      </p>
+      <div class="signature">— With love, GOOD CRUMB</div>
+
+      <div class="contact-box">
+        <span class="contact-label">Contact Us</span>
+        <a class="line-btn" href="https://line.me/R/ti/p/@982ctfhr" target="_blank" rel="noopener noreferrer">
+          <span class="line-dot"></span>
+          <span>LINE OA: @982ctfhr</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="gift-wrapper" id="gift" role="button" aria-label="Open gift box">
+      <div class="box-lid">
+        <div class="bow"></div>
+      </div>
+      <div class="box-body"></div>
+    </div>
+    <div class="hint">กำลังเปิดกล่องของขวัญ...</div>
+  </main>
+
+  <script>
+    // Create twinkling stars
+    const starsEl = document.getElementById('stars');
+    for (let i = 0; i < 24; i++) {
+      const s = document.createElement('div');
+      s.className = 'star';
+      s.style.left = Math.random() * 100 + '%';
+      s.style.top = Math.random() * 100 + '%';
+      s.style.setProperty('--dur', (1.8 + Math.random() * 2.2) + 's');
+      s.style.animationDelay = (Math.random() * 2) + 's';
+      starsEl.appendChild(s);
+    }
+
+    // Auto-open gift box
+    const stage = document.getElementById('stage');
+    const gift = document.getElementById('gift');
+
+    setTimeout(() => {
+      stage.classList.add('opened');
+    }, 800);
+
+    gift.addEventListener('click', () => {
+      stage.classList.toggle('opened');
+    });
+  </script>
+</body>
+</html>
